@@ -1,0 +1,1 @@
+Got questions? Reply to the [GBAtemp thread](https://gbatemp.net/threads/release-dummy-file-creator-for-hiyacfw.573640/), ask me on the [Universal-Team Discord](https://universal-team.net/discord), or make an [issue](https://github.com/Epicpkmn11/dfc/issues/new/choose)
